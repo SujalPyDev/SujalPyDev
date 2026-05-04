@@ -50,7 +50,7 @@ I'm a 23-year-old developer from Shahdol, MP, combining business knowledge with 
 
 - **BCom** - Pandit Sambhunath Shukla University, Shahdol (2024-2026)
 - **Diploma in Computer Application** - Dr. C.V. Raman University (2023-2024)
-- **IBM Python Developer Professional Certificate** - Verified ✓
+- ** Infosys Python Developer Professional Certificate** - Verified ✓
 
 ---
 
