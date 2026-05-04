@@ -2,7 +2,7 @@
 
 **Python Developer | Data Analyst | Open to Internships**
 
-🎓 BCom Student (2nd Year) at PSSU | 💼 IBM Python Developer Certified
+🎓 BCom Student (2nd Year) at PSSU | 💼  Infosys Python Developer Certified
 
 ---
 
